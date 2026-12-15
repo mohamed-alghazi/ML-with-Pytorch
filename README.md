@@ -1,4 +1,4 @@
-# Introduction to Machine Learning with PyTorch
+# Machine Learning with PyTorch
 
 I worked on these three projects during Udacity’s Introduction to Machine Learning with PyTorch course.
 
