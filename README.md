@@ -1,9 +1,7 @@
 # Introduction to Machine Learning with PyTorch
 
-I worked on these three projects during Udacity’s Introduction to Machine Learning with PyTorch course.
+These are my three projects from Udacity.
 
-- [Supervised · Finding Donors](Supervised/Finding_Donors.ipynb) — I compared classifiers on U.S. census data to predict who earns more than $50,000 a year and help CharityML identify potential donors.
-- [Unsupervised · Customer Segments](Unsupervised/Identify_Customer_Segments.ipynb) — I used PCA and K-means to find demographic groups that were more common among a mail-order company’s customers than in the German population.
-- [PyTorch · CIFAR-10 Image Classifier](PyTorch/CIFAR-10_Image_Classifier.ipynb) — I trained a convolutional neural network to recognize 10 image categories, including airplanes, cats, and trucks.
-
-
+- [Finding Donors](Supervised/Finding_Donors.ipynb) — I compared three classifiers to predict whether someone earns over $50,000 a year.
+- [Customer Segments](Unsupervised/Identify_Customer_Segments.ipynb) — I used PCA and K-means to compare customers with the general population in Germany.
+- [CIFAR-10](PyTorch/CIFAR-10_Image_Classifier.ipynb) — I trained a CNN in PyTorch and got 84.88% test accuracy.
